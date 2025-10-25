@@ -42,17 +42,17 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyB9B5kmwfOnrsOe5eNA7Z-PsTobRRO3iz0',
-    appId: '1:912464547342:web:552f1c9ed124b20537f65f',
+    appId: '1:912464547342:web:f1a97b3f6fb75ab437f65f',
     messagingSenderId: '912464547342',
     projectId: 'cineteca-30b1e',
     authDomain: 'cineteca-30b1e.firebaseapp.com',
     storageBucket: 'cineteca-30b1e.firebasestorage.app',
-    measurementId: 'G-87SNT1KBMC',
+    measurementId: 'G-Y026V3BVJ9',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyDL9klwXHFX5iY5d3MmNXvKWWbFv5kaoT8',
-    appId: '1:912464547342:android:8cb936c676f06b7037f65f',
+    appId: '1:912464547342:android:f97fbe3bbb14c95737f65f',
     messagingSenderId: '912464547342',
     projectId: 'cineteca-30b1e',
     storageBucket: 'cineteca-30b1e.firebasestorage.app',
@@ -60,30 +60,29 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBMAGAlU_J_yy9Ftw6vf3n13BW6-Wgb-1g',
-    appId: '1:912464547342:ios:6f72d4df67de7e6637f65f',
+    appId: '1:912464547342:ios:501bde7da3bc6cc237f65f',
     messagingSenderId: '912464547342',
     projectId: 'cineteca-30b1e',
     storageBucket: 'cineteca-30b1e.firebasestorage.app',
-    iosBundleId: 'com.example.cineteca',
+    iosBundleId: 'com.example.utilizaciondewidgets',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBMAGAlU_J_yy9Ftw6vf3n13BW6-Wgb-1g',
-    appId: '1:912464547342:ios:6f72d4df67de7e6637f65f',
+    appId: '1:912464547342:ios:501bde7da3bc6cc237f65f',
     messagingSenderId: '912464547342',
     projectId: 'cineteca-30b1e',
     storageBucket: 'cineteca-30b1e.firebasestorage.app',
-    iosBundleId: 'com.example.cineteca',
+    iosBundleId: 'com.example.utilizaciondewidgets',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
     apiKey: 'AIzaSyB9B5kmwfOnrsOe5eNA7Z-PsTobRRO3iz0',
-    appId: '1:912464547342:web:408bcce44266480837f65f',
+    appId: '1:912464547342:web:552f1c9ed124b20537f65f',
     messagingSenderId: '912464547342',
     projectId: 'cineteca-30b1e',
     authDomain: 'cineteca-30b1e.firebaseapp.com',
     storageBucket: 'cineteca-30b1e.firebasestorage.app',
-    measurementId: 'G-S7FRFG4KB9',
+    measurementId: 'G-87SNT1KBMC',
   );
-
 }
