@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "912464547342",
+    "project_id": "cineteca-30b1e",
+    "storage_bucket": "cineteca-30b1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912464547342:android:8cb936c676f06b7037f65f",
+        "android_client_info": {
+          "package_name": "com.example.cineteca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL9klwXHFX5iY5d3MmNXvKWWbFv5kaoT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912464547342:android:f97fbe3bbb14c95737f65f",
+        "android_client_info": {
+          "package_name": "com.example.utilizaciondewidgets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL9klwXHFX5iY5d3MmNXvKWWbFv5kaoT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
